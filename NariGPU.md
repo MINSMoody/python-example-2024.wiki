@@ -1,0 +1,27 @@
+# Login via SSH:
+
+```
+ssh huttercl@narigpu01.ee.ethz.ch
+```
+
+# Storage Locations:
+There is a local /scratch disk on narigpu01 with several 100GB available. It is much faster than your home directory, and the files stored in /scratch do not count towards your quota. Although, you need to be aware that it is not backupped. Please store your files in a subfolder /scratch/<your_username>/ to avoid a big mess in the /scratch disk.
+
+# Install Conda
+Use the script in https://computing.ee.ethz.ch/Programming/Languages/Conda Section 1
+When the script asks you, use the local option (i.e. localscratch)
+
+# Install pytorch
+make a conda environment and install pytorch. To use cuda the pytorch version has to be compatible with the current driver of the GPUs. 
+The following commands have been tried and work:
+
+```
+# CUDA 10.6
+conda install pytorch torchvision torchaudio pytorch-cuda=11.6 pytorch=1.13.1 -c pytorch -c nvidia
+```
+
+you can use `nvidia-smi` to see the current CUDA and driver versions and try to install a newer version if needed. see also https://pytorch.org/get-started/previous-versions/
+
+
+# VS Code
+Reminder, its possible to set up VSCode such that you can access the server comfortably like you would a local folder. 
