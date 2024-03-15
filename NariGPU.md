@@ -20,8 +20,9 @@ The following commands have been tried and work:
 conda install pytorch torchvision torchaudio pytorch-cuda=11.6 pytorch=1.13.1 -c pytorch -c nvidia
 ```
 
-you can use `nvidia-smi` to see the current CUDA and driver versions and try to install a newer version if needed. see also https://pytorch.org/get-started/previous-versions/
+you can use `nvidia-smi` to see the current CUDA and driver versions and try to install a newer version if needed. see also https://pytorch.org/get-started/previous-versions/  
 
+Please also update this wiki page with the commands you used to install a newer pytorch version. 
 
 # VS Code
 Reminder, its possible to set up VSCode such that you can access the server comfortably like you would a local folder. 
