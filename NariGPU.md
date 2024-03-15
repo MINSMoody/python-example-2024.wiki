@@ -1,7 +1,7 @@
 # Login via SSH:
 
 ```
-ssh huttercl@narigpu01.ee.ethz.ch
+ssh <your_usual_eth_handle>@narigpu01.ee.ethz.ch
 ```
 
 # Storage Locations:
