@@ -1,1 +1,1 @@
-[GPU Server](NariGPU.md)
+[GPU Server](NariGPU)
