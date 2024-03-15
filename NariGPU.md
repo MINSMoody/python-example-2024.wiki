@@ -8,7 +8,7 @@ ssh <your_usual_eth_handle>@narigpu01.ee.ethz.ch
 There is a local /scratch disk on narigpu01 with several 100GB available. It is much faster than your home directory, and the files stored in /scratch do not count towards your quota. Although, you need to be aware that it is not backupped. Please store your files in a subfolder /scratch/<your_username>/ to avoid a big mess in the /scratch disk.
 
 # Install Conda
-Use the script in https://computing.ee.ethz.ch/Programming/Languages/Conda Section 1
+Use the script in https://computing.ee.ethz.ch/Programming/Languages/Conda Section 1   
 When the script asks you, use the local option (i.e. localscratch)
 
 # Install pytorch
