@@ -20,6 +20,11 @@ The following commands have been tried and work:
 conda install pytorch torchvision torchaudio pytorch-cuda=11.6 pytorch=1.13.1 -c pytorch -c nvidia
 ```
 
+```
+# CUDA 12.1
+conda install pytorch==2.2.0 torchvision==0.17.0 torchaudio==2.2.0 pytorch-cuda=12.1 -c pytorch -c nvidia
+```
+
 you can use `nvidia-smi` to see the current CUDA and driver versions and try to install a newer version if needed. see also https://pytorch.org/get-started/previous-versions/  
 
 Please also update this wiki page with the commands you used to install a newer pytorch version. 
