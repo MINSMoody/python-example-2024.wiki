@@ -29,7 +29,7 @@ you can use `nvidia-smi` to see the current CUDA and driver versions and try to 
 
 Please also update this wiki page with the commands you used to install a newer pytorch version. 
 
-To directly create an environment with CUDA 12.1:
+To directly create an environment with CUDA 12.1 (with name physionet):
 ```
 CONDA_OVERRIDE_CUDA=12.1 conda create --name physionet pytorch torchvision pytorch-cuda --channel pytorch --channel nvidia
 ```
